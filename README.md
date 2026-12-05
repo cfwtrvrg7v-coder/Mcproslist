@@ -1,35 +1,4 @@
 
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MC PRO LIST</title>
-
-<style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: #101510;
-  color: white;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  background: #17251a;
-  padding: 25px;
-  text-align: center;
-  border-bottom: 3px solid #36d653;
-}
-
-header h1 {
-  color: #36d653;
-  font-size: 35px;
-}
-
-.hero {
-  text-align: center;
   padding: 35px 15px;
 }
 
@@ -183,3 +152,4 @@ function searchPlayers() {
 
 </body>
 </html>
+
